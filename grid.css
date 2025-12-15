@@ -1,0 +1,89 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+header{
+    background-color: #333;
+    color: white;
+    padding: 1rem;
+}
+
+.main-container{
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns: repeat(auto-fill , minmax(250px ,1fr));
+}
+
+header , footer{
+    grid-column: 1/-1;
+
+}
+footer{
+    text-align: center;
+}
+
+main{
+    margin: 20px 10px;
+    
+}
+
+nav{
+    display: flex;
+    justify-content: space-betwee;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+.logo{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+ 
+
+nav {
+    display: flex;                /* Creates a flex container */
+    justify-content: space-between; /* Spreads items across container */
+    align-items: center;          /* Centers items vertically */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.zoon{
+    font-size: 10rem;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: all 0.3;
+}
+
+
+
+.red{
+    background: linear-gradient(#700202,#fb270b);
+}
+
+.yellow{
+    background: linear-gradient(#c9c605,#f7fb0b);
+}
+
+.blue{
+    background: linear-gradient(#04046d,#334eff);
+}
+
+.purple{
+    background: linear-gradient(#610250,#f8098d);
+}
+
+.zoon:hover{
+    box-shadow: 0px 0px 20px 5px gray;
+    transform: scale(1.05);
+}
+
+footer{
+    background-color: #333;
+    color: white;
+    padding: 1rem;
+}
